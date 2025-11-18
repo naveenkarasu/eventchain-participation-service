@@ -1,0 +1,6 @@
+@EventChain.Participation.Service_HostAddress = http://localhost:5023
+
+GET {{EventChain.Participation.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
